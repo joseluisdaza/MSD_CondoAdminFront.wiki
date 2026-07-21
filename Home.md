@@ -90,6 +90,7 @@ Esta wiki contiene toda la información sobre las rutas, navegación, módulos y
 Estos videos te guiarán paso a paso a través de las funcionalidades principales del sistema.
 
 #### **00 - Demostración General del Sistema**
+
 [▶ Ver video](https://youtu.be/U72IiUEXyoo) - Introducción general y vista general del sistema
 
 ---
@@ -97,9 +98,11 @@ Estos videos te guiarán paso a paso a través de las funcionalidades principale
 ### 👤 Autenticación y Configuración
 
 #### **01 - Login y Logout**
+
 [▶ Ver video](https://youtu.be/pgkut6u8Y8g) - Cómo iniciar sesión y cerrar sesión en el sistema
 
 #### **02 - Configuración de Usuario**
+
 [▶ Ver video](https://youtu.be/tJnxTu-n5Ws) - Editar perfil personal y datos de usuario
 
 ---
@@ -107,12 +110,15 @@ Estos videos te guiarán paso a paso a través de las funcionalidades principale
 ### 🏠 Gestión de Propiedades
 
 #### **03 - Creación de un Tipo de Propiedad**
+
 [▶ Ver video](https://youtu.be/ql2WRUOp6qQ) - Cómo crear tipos de propiedades (Departamento, Casa, etc.)
 
 #### **04 - Creación de una Propiedad**
+
 [▶ Ver video](https://youtu.be/J5-mF-k9fYQ) - Cómo crear una nueva propiedad en el sistema
 
 #### **05 - Asignación de Propiedad a Usuario**
+
 [▶ Ver video](https://youtu.be/Vx7YCY52G_o) - Cómo asignar una propiedad a un usuario/propietario
 
 ---
@@ -120,15 +126,19 @@ Estos videos te guiarán paso a paso a través de las funcionalidades principale
 ### 📊 Gestión de Expensas y Pagos
 
 #### **06 - Creación de Categoría de Expensa**
+
 [▶ Ver video](https://youtu.be/BVRbyGUlJfk) - Cómo crear nuevas categorías de gastos
 
 #### **07 - Creación de Expensa**
+
 [▶ Ver video](https://youtu.be/-wErZIb30ag) - Cómo crear una nueva expensa sobre una propiedad
 
 #### **08 - Pago de Expensa (Cuenta Admin)**
+
 [▶ Ver video](https://youtu.be/Sx-JQ7TTMFc) - Cómo registrar un pago desde cuenta administrador
 
 #### **09 - Pago de Expensa (Cuenta Habitante)**
+
 [▶ Ver video](https://youtu.be/SRjfM3IpLfk) - Cómo registrar un pago desde cuenta de habitante
 
 ---
@@ -136,9 +146,11 @@ Estos videos te guiarán paso a paso a través de las funcionalidades principale
 ### 🏋️ Gestión de Recursos
 
 #### **10 - Creación de Tipo de Recurso Compartido**
+
 [▶ Ver video](https://youtu.be/BD3DOHjVOhk) - Cómo crear nuevos tipos de recursos (Salón, Cancha, etc.)
 
 #### **11 - Reserva de Recurso Compartido**
+
 [▶ Ver video](https://youtu.be/WkvQ4bQxS74) - Cómo hacer una reserva de recursos
 
 ---
@@ -146,6 +158,7 @@ Estos videos te guiarán paso a paso a través de las funcionalidades principale
 ### 📈 Reportes
 
 #### **12 - Ejecución de Reporte**
+
 [▶ Ver video](https://youtu.be/0SalZWqEVyo) - Cómo generar y ejecutar reportes del sistema
 
 ---
