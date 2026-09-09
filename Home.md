@@ -8,7 +8,22 @@ Esta wiki contiene toda la información sobre las rutas, navegación, módulos y
 
 ## 📚 Índice Principal de Documentación
 
-### 📖 Documentos Disponibles
+### � Documentación de Usuario
+
+📘 **[Manual de Usuario - MSD Condominio Admin](Manual_De_Usuario.md)** ⭐ **PARA USUARIOS FINALES**
+
+Guía completa para los usuarios del sistema con procedimientos paso a paso:
+
+- **[Autenticación](10-AUTENTICACION.md)** - Login y Logout
+- **[Configuración de Usuario](11-CONFIGURACION-USUARIO.md)** - Gestión de perfil
+- **[Gestión de Propiedades](12-PROPIEDADES.md)** - Crear y asignar propiedades
+- **[Gestión de Expensas](13-EXPENSAS.md)** - Crear expensas y procesar pagos
+- **[Recursos Compartidos](14-RECURSOS-COMPARTIDOS.md)** - Crear y reservar recursos
+- **[Reportes](15-REPORTES.md)** - Generar reportes del sistema
+
+---
+
+### 📖 Documentos Técnicos - Arquitectura del Frontend
 
 1. **[01-FRONTEND-OVERVIEW.md](01-FRONTEND-OVERVIEW.md)**
    - Overview general del frontend
